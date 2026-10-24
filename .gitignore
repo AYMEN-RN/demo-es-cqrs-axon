@@ -1,0 +1,45 @@
+# ---- Maven ----
+target/
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# ---- Environnement ----
+.env
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Données locales ----
+data/
+*.db
+
+# ---- OS ----
+Thumbs.db
+.DS_Store
+
+# ---- Artefacts compilés ----
+*.class
+
+# ---- Documentation & livrables internes (non versionnés) ----
+docs/
+report/
+rapport-tp.md
+AGENTS.md
+.opencode/
+report.md
+
+# ---- Dépendances / builds annexes ----
+build/
+node_modules/
+__pycache__/
+
+# ---- Supports de cours ----
+*.pdf
